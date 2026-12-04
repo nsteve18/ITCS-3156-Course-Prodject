@@ -1,0 +1,4 @@
+Model,Precision,Recall,F1-Score,ROC-AUC,PR-AUC,TP,FP,FN,TN
+XGBoost (scale_pos_weight),1.0,0.2222,0.3636,0.928,0.3915,4,0,14,9982
+Random Forest (Balanced),0.0,0.0,0.0,0.8612,0.114,0,0,18,9982
+Logistic Regression (Balanced),0.0059,0.6667,0.0117,0.8367,0.0759,12,2014,6,7968
